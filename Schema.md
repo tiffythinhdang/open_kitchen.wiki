@@ -1,0 +1,73 @@
+# Database Schema
+
+## users
+| column names       | data type      | details         |
+| ------------------ |:--------------:| ---------------:|
+| id                 | integer        | not null, primary key        |
+| first_name         | string        | not null        |
+| last_name              | string        | not null        |
+| email                 | string        | not null, indexed, unique        |
+| password_digest         | string        | not null        |
+| session_token                 | string        | not null, indexed, unique        |
+| location         | string        | optional, default: null
+
+
+## kitchens
+| column names       | data type      | details         |
+| ------------------ |:--------------:| ---------------:|
+| id                 | integer        | not null, primary key        |
+| name         | string        | not null        |
+| cuisine_type              | string        | not null       |
+| average_rating                 | integer        | not null, indexed       |
+| number_reviews         | integer        | not null        |
+| address                 | string        | not null, unique        |
+| city         | string        | not null, indexed |
+| country                 | string        | not null, indexed       |
+| phone_number         | string        | not null |
+| menu         | text        | not null |
+
+## reservations
+| column names       | data type      | details         |
+| ------------------ |:--------------:| ---------------:|
+| id                 | integer        | not null, primary key        |
+| user_id         | integer        | not null, indexed        |
+| kitchen_id              | integer        |  not null, indexed       |
+| time_slot_id                 | integer        | not null, indexed       |
+| date         | date        | not null, indexed        |
+| number_people                 | number        | not null        |
+| state        | string        | indexed, inclusion: { in: [ "cancelled", "fulfilled", "upcoming" ] }|
+* index on [:kitchen_id, :user_id, :time_slot_id, :date ], unique: true
+
+## timeslots
+| column names       | data type      | details         |
+| ------------------ |:--------------:| ---------------:|
+| id                 | integer        | not null, primary key        |
+| day         | string        | not null        |
+| time              | time        | not null       |
+
+
+## kitchen_timeslot_capacities
+| column names       | data type      | details         |
+| ------------------ |:--------------:| ---------------:|
+| id                 | integer        | not null, primary key        |
+| timeslot_id         | integer        | not null, indexed        |
+| kitchen_id              | integer        |  not null, indexed       |
+| capacity               | integer        | not null      |
+
+
+## reviews
+| column names       | data type      | details         |
+| ------------------ |:--------------:| ---------------:|
+| id                 | integer        | not null, primary key        |
+| body                 | text        | not null        |
+| rating                 | number        | not null, indexed        |
+| user_id         | integer        | not null, indexed        |
+| kitchen_id              | integer        |  not null, indexed       |
+
+
+## favorites (joint-table)
+| column names       | data type      | details         |
+| ------------------ |:--------------:| ---------------:|
+| id                 | integer        | not null, primary key        |
+| user_id         | integer        | not null, indexed        |
+| kitchen_id              | integer        |  not null, indexed       |
