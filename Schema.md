@@ -34,7 +34,7 @@
 | kitchen_id              | integer        |  not null, indexed       |
 | time_slot_id                 | integer        | not null, indexed       |
 | date         | date        | not null, indexed        |
-| number_people                 | number        | not null        |
+| party_size                 | number        | not null        |
 | state        | string        | indexed, inclusion: { in: [ "cancelled", "fulfilled", "upcoming" ] }|
 * index on [:kitchen_id, :user_id, :time_slot_id, :date ], unique: true
 
