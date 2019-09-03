@@ -89,6 +89,6 @@
     reviews: ["Body cannot be blank", "Rating cannot be blank"]
   },
 
-  session: { currentUserId: 25 }
+  session: { currentUserId: 11 }
 }
 ```
