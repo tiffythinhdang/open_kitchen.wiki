@@ -1,7 +1,7 @@
 ```
 {
   entities: {
-    currentUser: {
+    users: {
       11: {
         id: 11,
         firstName: Andy,
@@ -85,8 +85,8 @@
   },
 
   errors: {
-    login: ["Incorrect username/password combination"],
-    reviews: ["Body cannot be blank", "Rating cannot be blank"]
+    session: ["Incorrect username/password combination"],
+    reviews: ["Body cannot be blank", "Rating cannot be blank"],
   },
 
   session: { currentUserId: 11 }
