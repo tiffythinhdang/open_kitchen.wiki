@@ -11,22 +11,36 @@ _The following routes, defined in App, will render components between NavBar and
 
 * /
   * Splash
+
 * /login
   * SessionForm
+
 * /signup
   * SessionForm
+
 * /search
+  * SearchBar
+  * FilterSection
   * KitchensIndex
-  * KitchenIndexItem
-* /kitchens
+  * KitchensIndexItem
+
+* /kitchens/:kitchenId
+  * KitchenDetailView
+  * ReservationForm
+  * CommentsIndex
+  * CommentsIndexItem
+
 * /users/:userId
   * ProfileComponent
-  * ChirpForm
+  * UserForm
+
 * /reservations/:reservationId/edit
   * ReservationForm
+
 * /reservations/
   * ReservationsIndex
   * ReservationsIndexItem
+
 * /favorites
-   * FavoriteKitchensIndex
+  * FavoriteKitchensIndex
   * FavoriteKitchensIndexItem
