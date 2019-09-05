@@ -1,4 +1,4 @@
 # OpenKitchen Design Documents
 
 
-* [Schema](../schema)
+* [Schema](/Schema)
