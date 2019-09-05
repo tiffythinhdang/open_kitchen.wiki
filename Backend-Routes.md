@@ -3,27 +3,27 @@
 
 ## API Endpoints
 
-### users
+### `users`
 * `POST /api/users` - sign up
 * `PATCH /api/users/:user_id` - update user's preferences on culinary experiences
 
-### session
+### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
-### reservations
+### `reservations`
 * `GET /api/search` - returns all available experiences filtered by params
 * `GET /api/reservations` - returns all reservations that belongs to the current user
 * `GET /api/reservations/:reservation_id` - returns an upcoming reservation
 * `POST /api/reservations` - creates a reservation
 * `PATCH /api/reservations/:reservation_id` - edits a reservation
 
-### comments
+### `comments`
 * `POST /api/comments/` - posts a comment
 * `PATCH /api/comments/:comment_id` - updates a comment
 * `DELETE /api/comments/:comment_id`  - deletes a comment
 
-### favorites
+### `favorites`
 * `POST /api/favorites/` - favorites an experience
 * `DELETE /api/favorites/:favorite_id` - unfavorites an experience
 
