@@ -16,6 +16,7 @@
         id: 45,
         user_id: 11,
         kitchen_id: 97,
+        timeslot_id: 3,
         date: "11/23/2019",
         state: "upcoming",
         party_size: 2
@@ -24,6 +25,7 @@
         id: 23,
         user_id: 11,
         kitchen_id: 101,
+        timeslot_id: 13,
         date: "12/28/2018",
         state: "fulfilled",
         party_size: 2
@@ -38,7 +40,10 @@
         cost: 56,
         average_rating: 4.2,
         number_reviews: 230,
-        city: "San Francisco"
+        city: "San Francisco",
+        country: Taiwan,
+        phone number:45678945,
+        address: 45 Weiwei Str
       },
       2: {
         id: 2,
