@@ -17,7 +17,7 @@
 ### 5. Favorites (1 day)
 * Registered users can favorite experiences and save them to a list.
 
-### 5. Dashboard and Profile (1 day)
+### 6. Dashboard and Profile (1 day)
 * Registered have a private dashboard and profile where they can track their reservations and favorite experiences.
 
 ### 7. Production README (0.5 days)
