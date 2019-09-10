@@ -1,5 +1,3 @@
-**OpenKitchen**, inspired by _OpenTable_, is an online platform that allows users to **_discover_** and **_reserve culinary experiences_** that are **_designed and hosted by locals_** around the world. 
-
 ### 1. Hosting on Heroku
 
 ### 2. New account creation, login, logout (2 days)
