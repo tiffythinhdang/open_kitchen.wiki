@@ -21,7 +21,7 @@
 | `cost`              | integer        | not null, indexed       |
 | `average_rating`                 | integer        | not null, indexed       |
 | `number_reviews`        | integer        | not null        |
-| `address`                 | string        | not null, unique        |
+| `address`                 | string        | not null        |
 | `city`         | string        | not null, indexed |
 | `country`                 | string        | not null, indexed       |
 | `phone_number`         | string        | not null |
