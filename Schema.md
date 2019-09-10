@@ -18,7 +18,7 @@
 | `id`                 | integer        | not null, primary key        |
 | `name`       | string        | not null        |
 | `cuisine`              | string        | not null       |
-| `cost`              | number        | not null, indexed       |
+| `cost`              | integer        | not null, indexed       |
 | `average_rating`                 | integer        | not null, indexed       |
 | `number_reviews`        | integer        | not null        |
 | `address`                 | string        | not null, unique        |
