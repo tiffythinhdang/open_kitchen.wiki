@@ -19,12 +19,13 @@
 | `name`       | string        | not null        |
 | `cuisine`              | string        | not null       |
 | `cost`              | integer        | not null, indexed       |
-| `average_rating`                 | integer        | not null, indexed       |
-| `number_reviews`        | integer        | not null        |
+| `average_rating`                 | integer        | indexed       |
+| `number_reviews`        | integer        | default: 0        |
 | `address`                 | string        | not null        |
 | `city`         | string        | not null, indexed |
 | `country`                 | string        | not null, indexed       |
 | `phone_number`         | string        | not null |
+| `description`         | text        | not null |
 | `menu`         | text        | not null |
 
 ## `reservations`
