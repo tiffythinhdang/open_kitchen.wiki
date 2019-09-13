@@ -86,7 +86,17 @@
   },
 
   ui: {
-    loading: true/false
+    loading: true/false,
+    modal: {
+      open: true/false,
+      showSignUp: true/false,
+      showLogIn: true/false
+    },
+    filters: {
+      price: 2,
+      city: San Francisco,
+      cuisine: Chinese,
+    }
   },
 
   errors: {
